@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 10</title>
+</head>
+<body>
+    <form action="" id="formulario">
+        <label for="nombre">Nombre: </label>
+        <input type="text" name="nombre" id="nombre">
+        <br>
+        <label for="apellidos">Apellidos: </label>
+        <input type="text" name="apellidos" id="apellidos">
+        <br>
+        <label for="email">Email: </label>
+        <input type="text" name="email" id="email">
+        <br>
+        <label for="edad">Edad: </label>
+        <input type="number" name="edad" id="edad">
+        <br><br>
+
+        <label for="nivel">Nivel: </label>
+        <br>
+        Principiante <input type="radio" name="nivel" id="principiante">
+        || Intermedio <input type="radio" name="nivel" id="intermedio">
+        || Avanzado <input type="radio" name="nivel" id="avanzado">
+        <br><br>
+        <label for="tecnologias">Tecnologías conocidas: </label>
+        <br>
+        <input type="checkbox" name="tecnologias" id="html"> HTML
+        <input type="checkbox" name="tecnologias" id="css"> CSS
+        <input type="checkbox" name="tecnologias" id="python"> Python
+        <input type="checkbox" name="tecnologias" id="php"> PHP
+        <br><br>
+        <label for="modalidad">Modalidad: </label>
+        <br>
+        <input type="radio" name="modalidad" id="presencial"> Presencial
+        <input type="radio" name="modalidad" id="online"> Online
+        <input type="radio" name="modalidad" id="hibrido"> Hibrido
+        <br><br>
+        <label for="curso">Cursos: </label>
+        <br>
+        <select multiple name="curso" id="curso">
+            <option value="typeScript">TypeScript</option>
+            <option value="javaScript">JavaScript</option>
+            <option value="nodeJS">Node.js</option>
+            <option value="react">React</option>
+            <option value="git">Git</option>
+        </select>
+        <br><br>
+        <label for="descripcion">Breve Descripción Sobre Ti: </label>
+        <input type="text" name="descripcion" id="textTarea">
+        <br><br>
+        <button type="button" id="envio">Enviar</button>
+    </form>
+
+    <div id="errores"></div>
+</body>
+</html>
